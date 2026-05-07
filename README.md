@@ -1,16 +1,85 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Loga Mathesh</h1>
+<h3 align="center">Building practical software that solves real-world problems</h3>
 
-<!--
-**LogaMathesh/LogaMathesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Passionate about technology, AI, and product engineering.
+  <br>
+  I enjoy solving real-world problems through intelligent systems and scalable software.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🧠 Interested in **Artificial Intelligence & Machine Learning**
+- 🌍 Motivated by solving **real-world problems around me**
+- 💻 Building products using **Python, Flask, React, PostgreSQL**
+- 🔬 Exploring **LLMs, Recommendation Systems, and Applied AI**
+- 📈 Constantly learning system design, backend engineering, and scalable architecture
+- ⚡ Belief: **Technology should solve practical problems, not just be impressive**
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+- Python
+- JavaScript
+- SQL
+
+**Frontend**
+- React
+- HTML
+- CSS
+- Tailwind
+
+**Backend**
+- Flask
+- REST APIs
+
+**Database**
+- PostgreSQL
+
+**AI / ML**
+- Scikit-learn
+- Pandas
+- NumPy
+- OpenAI APIs
+- Hugging Face Models
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🔨 What I'm Building
+
+- AI-powered recommendation systems  
+- Intelligent search / retrieval systems  
+- Full-stack web products  
+- Applied machine learning projects  
+- Scalable backend systems  
+
+---
+
+## 📌 Philosophy
+
+> Build useful things.  
+> Solve meaningful problems.  
+> Keep learning.  
+> Ship fast. Improve constantly.
+
+---
+
+## 🤝 Connect
+
+- LinkedIn: https://www.linkedin.com/in/loga-mathesh-bb9ba1320/?skipRedirect=true
+- Email: matheshloga2006@gmail.com
+
+---
+
+<p align="center">
+  <b>Turning ideas into products through software + AI.</b>
+</p>
