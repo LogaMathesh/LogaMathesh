@@ -2,7 +2,7 @@
 <h3 align="center">To crack the system first UNDERSTAND the system!</h3>
 
 <p align="center">
-  Passionate about technology, AI, and product engineering.
+  Curious about technology, AI, and product engineering.
   <br>
   I enjoy solving real-world problems through intelligent systems and scalable software.
 </p>
@@ -26,19 +26,23 @@
 - Python
 - JavaScript
 - SQL
+- Java
 
 **Frontend**
 - React
 - HTML
 - CSS
 - Tailwind
+- Flutter
 
 **Backend**
 - Flask
 - REST APIs
+- Srping boot(started)
 
 **Database**
 - PostgreSQL
+- SQL
 
 **AI / ML**
 - Scikit-learn
@@ -51,17 +55,20 @@
 - Git
 - GitHub
 - VS Code
+- GitHub Actions
 
+**Deployment**
+-AWS
+-Automated testing and publshing app update 
 ---
 
 ## 🔨 What I'm Building
 
-- AI-powered recommendation systems  
-- Intelligent search / retrieval systems  
-- Full-stack web products  
-- Applied machine learning projects  
-- Scalable backend systems  
-
+- Student bus tracking
+- CRM for telecallers
+-  AI-powered recommendation systems   
+- Full-stack web products 
+  
 ---
 
 ## 📌 Philosophy
