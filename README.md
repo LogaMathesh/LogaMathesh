@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Loga Mathesh</h1>
-<h3 align="center">Building practical software that solves real-world problems</h3>
+<h3 align="center">To crack the system first UNDERSTAND the system!</h3>
 
 <p align="center">
   Passionate about technology, AI, and product engineering.
